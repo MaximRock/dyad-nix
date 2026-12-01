@@ -1,6 +1,6 @@
 {
   description =
-    "Dyad — local, open-source AI app builder (unofficial Nix package)";
+    "Unofficial Dyad (local AI app builder) package and Home Manager module for NixOS";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
