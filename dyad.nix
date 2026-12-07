@@ -14,7 +14,7 @@
 , libxkbcommon, libxrandr, mesa, nspr, nss, pango, systemd, }:
 
 let
-  version = "1.23.0";
+  version = "1.24.0";
   # Root LICENSE: upstream license statement + full FSL-1.1-ALv2 text.
   fslLicense = fetchurl {
     url = "https://raw.githubusercontent.com/dyad-sh/dyad/v${version}/LICENSE";
@@ -32,7 +32,7 @@ in stdenv.mkDerivation {
   src = fetchurl {
     url =
       "https://github.com/dyad-sh/dyad/releases/download/v${version}/dyad_${version}_amd64.deb";
-    hash = "sha256-5OcAHaEBNXLPPH3KqPi5bU2nNCQCamQfWYyGkQXBZzg=";
+    hash = "sha256-6mugVQAZnnFtNNWvlzau9+IL67k/oTr/J+lNdgNTub4=";
   };
 
   nativeBuildInputs = [ dpkg autoPatchelfHook ];
